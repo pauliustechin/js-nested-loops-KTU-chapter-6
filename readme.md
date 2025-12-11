@@ -1,3 +1,3 @@
 ## KTU programming exircises
-# Chapter 6
-# Nested loops.
+### Chapter 6
+### Nested loops.
